@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../BuildingBlocks/StreamingPlatform.BuildingBlocks/StreamingPlatform.BuildingBlocks.csproj" />
+    <ProjectReference Include="../../Modules/Users/StreamingPlatform.Modules.Users/StreamingPlatform.Modules.Users.csproj" />
+    <ProjectReference Include="../../Modules/Subscriptions/StreamingPlatform.Modules.Subscriptions/StreamingPlatform.Modules.Subscriptions.csproj" />
+    <ProjectReference Include="../../Modules/Orders/StreamingPlatform.Modules.Orders/StreamingPlatform.Modules.Orders.csproj" />
+    <ProjectReference Include="../../Modules/Payments/StreamingPlatform.Modules.Payments/StreamingPlatform.Modules.Payments.csproj" />
+    <ProjectReference Include="../../Modules/Transactions/StreamingPlatform.Modules.Transactions/StreamingPlatform.Modules.Transactions.csproj" />
+  </ItemGroup>
+</Project>
